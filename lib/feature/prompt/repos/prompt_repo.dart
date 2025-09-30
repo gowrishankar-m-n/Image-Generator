@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:developer';
 import 'dart:io';
 import 'dart:typed_data';
-
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:dio/dio.dart';
 
 class PromptRepo {
@@ -10,8 +10,7 @@ class PromptRepo {
     try {
       String url = 'https://api.vyro.ai/v1/imagine/api/generations';
       Map<String, dynamic> headers = {
-        'Authorization':
-            'Bearer vk-pWuUu4NOS51VfA7qudkMUoXKQRDR5upWqrPfnDFm3LOTU',
+        'Authorization': dotenv.env['IMAGINE_ART_API_KEY'],
       };
 
       Map<String, dynamic> payload = {

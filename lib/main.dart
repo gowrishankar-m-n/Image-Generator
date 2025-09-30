@@ -1,7 +1,13 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:image_generator/feature/prompt/ui/create_prompt_screen.dart';
+import 'package:flutter_dotenv/flutter_dotenv.dart';
 
-void main() {
+Future<void> main() async {
+  // Load the .env file
+  await dotenv.load(fileName: ".env");
+  
   runApp(const MyApp());
 }
 
