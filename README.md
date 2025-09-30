@@ -1,16 +1,18 @@
-# image_generator
+# 🎨 Flutter Image Generator App
 
-A new Flutter project.
+A Flutter application that generates stunning AI-powered images using the Imagine Art API. Built with BLoC state management for clean architecture and seamless user experience.
 
-## Getting Started
+# ✨ Features
 
-This project is a starting point for a Flutter application.
+🔹 Generate AI images from text prompts
+🔹 Uses Imagine Art API for image generation
+🔹 State management with BLoC (Business Logic Component)
+🔹 User-friendly and responsive UI
+🔹 Error handling and loading states
 
-A few resources to get you started if this is your first Flutter project:
+# 🛠️ Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🔹 Flutter (UI framework)
+🔹 BLoC (state management)
+🔹 Dart (programming language)
+🔹 Imagine Art API (AI image generation)
